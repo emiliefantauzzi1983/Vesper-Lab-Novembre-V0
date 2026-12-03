@@ -393,3 +393,5 @@ figure.art-photo { margin: 0 0 34px; }
 article.post .diptych { margin: 0 0 34px; gap: 12px; }
 article.post .diptych img { width: 100%; height: 230px; object-fit: cover; display: block; }
 article.post .diptych figcaption { font-size: 12px; }
+
+@media (min-width: 900px) and (max-width: 1180px) { .nav-links { gap: 14px; } .nav-links a { font-size: 13px; } }
